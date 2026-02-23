@@ -1,0 +1,9 @@
+npm install ssh2-sftp-client
+above  imp for our task
+
+https://www.npmjs.com/package/chokidar   - its handel file watcher
+
+chokidar
+fs-extra
+ ssh2-sftp-client
+ 
